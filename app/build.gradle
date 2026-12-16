@@ -1,0 +1,2 @@
+plugins { id 'com.android.application' }
+android { namespace 'ru.giseconomy.client'; compileSdk 34; defaultConfig { applicationId 'ru.giseconomy.client'; minSdk 23; targetSdk 34; versionCode 1; versionName '1.0' } }
